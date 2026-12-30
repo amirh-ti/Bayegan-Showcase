@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/logo.png" width="140" alt="Bayegan Logo">
+  <img src="media/Bayegan.ico" width="140" alt="Bayegan Logo">
 </p>
  
 <h1 align="center">📂 بایگان (Bayegan) 📂</h1>
