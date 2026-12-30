@@ -60,12 +60,23 @@
 <br>
  
 <p align="center">
-  <img src="media/screenshots/scan.png" width="420" alt="سربرگ اسکن و ورود مدارک">
-  <img src="media/screenshots/zonkan.png" width="420" alt="زونکن‌بندی خودکار مدارک">
+  <img src="screenshots/Scan.png" width="420" alt="سربرگ اسکن و ورود مدارک — تم روشن">
+  <img src="screenshots/Scan_Dark.png" width="420" alt="سربرگ اسکن و ورود مدارک — تم تیره">
 </p>
  
 <p align="center">
-  <img src="media/screenshots/templates.png" width="420" alt="قالب‌ها و تنظیمات کمک به OCR">
+  <img src="screenshots/Ghaleb.png" width="420" alt="قالب‌ها و تنظیمات کمک به OCR">
+  <img src="screenshots/Zonkan.png" width="420" alt="زونکن‌بندی خودکار مدارک">
+</p>
+ 
+<p align="center">
+  <img src="screenshots/Search.png" width="420" alt="جست‌وجو و پرینت مدارک">
+  <img src="screenshots/Edit.png" width="420" alt="پنجره ویرایش مدارک">
+</p>
+ 
+<p align="center">
+  <img src="screenshots/Hazf_Mohr.png" width="420" alt="بخش حذف مُهر">
+  <img src="screenshots/Ocr_Viewe.png" width="420" alt="مدرک از دید تشخیص نویسه نوری (OCR)">
 </p>
  
 </details>
